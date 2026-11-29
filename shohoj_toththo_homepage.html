@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shohoj Toththo | সহজ তথ্য</title>
+<style>
+:root{--blue:#0756a5;--red:#e63946;--ink:#18324b;--muted:#64748b;--pale:#eef6ff}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,"Noto Sans Bengali",sans-serif;color:var(--ink);background:#f7faff;line-height:1.55}
+header{background:#fff;border-bottom:1px solid #e5edf5;position:sticky;top:0;z-index:5}
+.wrap{width:min(1120px,92%);margin:auto}.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:22px;color:var(--blue)}.logo{width:42px;height:42px;border-radius:12px;background:var(--blue);color:white;display:grid;place-items:center;font-size:24px;position:relative}.logo:after{content:"+";position:absolute;color:#fff;background:var(--red);font-size:15px;width:19px;height:19px;border-radius:50%;display:grid;place-items:center;right:-5px;bottom:-4px}
+nav{display:flex;gap:22px;flex-wrap:wrap}nav a{color:#36516b;text-decoration:none;font-weight:600;font-size:14px}
+.hero{background:linear-gradient(120deg,#0756a5,#1679c9);color:white;padding:66px 0 58px}.hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:30px;align-items:center}.hero h1{font-size:clamp(32px,5vw,48px);line-height:1.2;margin:0 0 15px}.hero p{font-size:17px;color:#e7f2ff;max-width:650px}.tag{display:inline-block;background:#ffffff20;border:1px solid #ffffff55;padding:6px 12px;border-radius:30px;font-size:13px}.search{display:flex;background:white;border-radius:12px;padding:6px;margin-top:24px;max-width:600px}.search input{flex:1;min-width:0;border:0;outline:0;padding:13px;font-size:15px}.search button{background:var(--red);border:0;color:white;border-radius:9px;padding:0 20px;font-weight:bold}.hero-art{background:#ffffff18;border:1px solid #ffffff45;border-radius:24px;padding:28px;text-align:center;font-size:70px}
+section{padding:48px 0}.section-head{text-align:center;margin-bottom:26px}.section-head h2{margin:0 0 8px;font-size:28px}.section-head p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:#fff;border:1px solid #e5edf5;border-radius:16px;padding:20px;box-shadow:0 5px 18px #18324b08}.card .ico{font-size:27px}.card h3{margin:10px 0 5px;font-size:18px}.card p{margin:0;color:var(--muted);font-size:14px}.tools{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.tool{background:white;border:1px solid #e5edf5;border-radius:13px;padding:16px;display:flex;gap:12px;align-items:center}.tool span{font-size:25px}.tool b{font-size:14px}.banner{background:#fff0f1;border:1px solid #ffd5d9;border-radius:18px;padding:26px;display:flex;justify-content:space-between;align-items:center;gap:20px}.banner h2{margin:0 0 5px}.banner p{margin:0;color:#6b7280}.btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;border-radius:10px;padding:12px 18px;font-weight:bold;white-space:nowrap}
+footer{background:#102f50;color:#dceafa;padding:28px 0;text-align:center;font-size:14px}
+@media(max-width:800px){.hero-grid{grid-template-columns:1fr}.hero-art{display:none}.grid{grid-template-columns:repeat(2,1fr)}.tools{grid-template-columns:repeat(2,1fr)}nav{gap:10px}.nav{align-items:flex-start;flex-direction:column}}
+@media(max-width:520px){.grid,.tools{grid-template-columns:1fr}.hero{padding:45px 0}.banner{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><div class="brand"><div class="logo">ত</div> সহজ তথ্য</div><nav><a href="#home">হোম</a><a href="#categories">ক্যাটাগরি</a><a href="#tools">টুলস</a><a href="#about">আমাদের সম্পর্কে</a><a href="#contact">যোগাযোগ</a></nav></div></header>
+<main id="home">
+<div class="hero"><div class="wrap hero-grid"><div><span class="tag">সবার জন্য সহজ ডিজিটাল সেবা</span><h1>আপনার প্রয়োজনীয় কাজ<br>এখন এক জায়গায়</h1><p>ছবি সম্পাদনা, PDF, বাংলা ডকুমেন্ট, CV, পোস্টার ও নানা প্রয়োজনীয় অনলাইন টুলস—সহজেই ব্যবহার করুন।</p><div class="search"><input id="searchBox" placeholder="আপনার প্রয়োজনীয় টুল খুঁজুন..."><button onclick="searchTools()">খুঁজুন</button></div></div><div class="hero-art">🖥️<br><span style="font-size:18px">সহজ • দ্রুত • বিনামূল্যে</span></div></div></div>
+<section id="categories"><div class="wrap"><div class="section-head"><h2>সেবা বিভাগ</h2><p>আপনার প্রয়োজন অনুযায়ী বিভাগ বেছে নিন</p></div><div class="grid">
+<div class="card"><div class="ico">🖼️</div><h3>ছবি ও ডিজাইন</h3><p>ছবি রিসাইজ, ব্যাকগ্রাউন্ড, ব্যানার ও পোস্টার</p></div>
+<div class="card"><div class="ico">📄</div><h3>PDF টুলস</h3><p>PDF তৈরি, যুক্ত, ভাগ ও কমপ্রেস</p></div>
+<div class="card"><div class="ico">✍️</div><h3>বাংলা ডকুমেন্ট</h3><p>চুক্তিপত্র, আবেদন, অঙ্গীকারনামা ও দরখাস্ত</p></div>
+<div class="card"><div class="ico">🎓</div><h3>শিক্ষা ও প্রশ্নপত্র</h3><p>MCQ, প্রশ্নপত্র, রুটিন ও মার্কশিট</p></div>
+<div class="card"><div class="ico">💼</div><h3>CV ও চাকরি</h3><p>বাংলা-ইংরেজি CV ও চাকরির আবেদন</p></div>
+<div class="card"><div class="ico">🧮</div><h3>হিসাব ও ক্যালকুলেটর</h3><p>বয়স, জমির পরিমাপ, শতকরা ও কিস্তি</p></div>
+</div></div></section>
+<section id="tools" style="background:#eef6ff"><div class="wrap"><div class="section-head"><h2>জনপ্রিয় টুলস</h2><p>প্রয়োজনীয় কাজগুলো দ্রুত সম্পন্ন করুন</p></div><div class="tools" id="toolList">
+<div class="tool" data-name="বয়স ক্যালকুলেটর"><span>🎂</span><b>বয়স ক্যালকুলেটর</b></div><div class="tool" data-name="শতকরা হিসাব"><span>％</span><b>শতকরা হিসাব</b></div><div class="tool" data-name="জমির পরিমাপ"><span>📐</span><b>জমির পরিমাপ</b></div><div class="tool" data-name="ছবি রিসাইজ"><span>🖼️</span><b>ছবি রিসাইজ</b></div><div class="tool" data-name="PDF যুক্ত করুন"><span>📚</span><b>PDF যুক্ত করুন</b></div><div class="tool" data-name="CV তৈরি"><span>📋</span><b>CV তৈরি</b></div><div class="tool" data-name="QR কোড"><span>🔳</span><b>QR কোড তৈরি</b></div><div class="tool" data-name="বাংলা সংখ্যা"><span>🔢</span><b>বাংলা সংখ্যা রূপান্তর</b></div>
+</div><p id="noResult" style="display:none;text-align:center;color:#64748b">কোনো টুল পাওয়া যায়নি। অন্য শব্দ দিয়ে খুঁজুন।</p></div></section>
+<section id="about"><div class="wrap"><div class="section-head"><h2>কেন সহজ তথ্য?</h2><p>সহজ ব্যবহার, বাংলা নির্দেশনা এবং এক জায়গায় প্রয়োজনীয় ডিজিটাল সেবা</p></div><div class="grid"><div class="card"><div class="ico">🆓</div><h3>বিনামূল্যে ব্যবহার</h3><p>পরিকল্পনা অনুযায়ী সাধারণ টুলস সবার জন্য বিনামূল্যে রাখা হবে।</p></div><div class="card"><div class="ico">📱</div><h3>মোবাইল ও কম্পিউটার</h3><p>বিভিন্ন স্ক্রিনে ব্যবহার উপযোগী ডিজাইন।</p></div><div class="card"><div class="ico">🔒</div><h3>গোপনীয়তার গুরুত্ব</h3><p>সম্ভব হলে ফাইল আপনার ডিভাইসেই প্রক্রিয়াকরণের ব্যবস্থা থাকবে।</p></div></div></div></section>
+<section id="contact"><div class="wrap"><div class="banner"><div><h2>আপনার ডিজিটাল কাজের সহযোগী</h2><p>প্রিন্ট, কম্পিউটার ও আইটি সেবার জন্য যোগাযোগ করুন।</p></div><a class="btn" href="mailto:hello@shohojtoththo.com">যোগাযোগ করুন</a></div></div></section>
+</main><footer><div class="wrap">© ২০২৬ সহজ তথ্য (Shohoj Toththo) — সবার জন্য সহজ ডিজিটাল সেবা</div></footer>
+<script>
+function searchTools(){const q=document.getElementById('searchBox').value.trim().toLowerCase();let shown=0;document.querySelectorAll('.tool').forEach(el=>{const ok=el.dataset.name.toLowerCase().includes(q);el.style.display=ok?'flex':'none';if(ok)shown++});document.getElementById('noResult').style.display=shown?'none':'block'}
+document.getElementById('searchBox').addEventListener('input',searchTools);
+</script></body></html>
