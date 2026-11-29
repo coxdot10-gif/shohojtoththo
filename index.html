@@ -1,1 +1,479 @@
 
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Court Work Academy BD | কোর্টের কাজ শিখুন</title>
+
+<style>
+:root{
+--blue:#0756a5;
+--red:#e63946;
+--ink:#18324b;
+--muted:#64748b;
+--pale:#eef6ff;
+}
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:Arial,"Noto Sans Bengali",sans-serif;
+color:var(--ink);
+background:#f7faff;
+line-height:1.6;
+}
+.wrap{width:min(1120px,92%);margin:auto}
+
+header{
+background:white;
+border-bottom:1px solid #e5edf5;
+position:sticky;top:0;z-index:10;
+}
+.nav{
+display:flex;justify-content:space-between;
+align-items:center;gap:15px;padding:14px 0;
+}
+.brand{
+display:flex;align-items:center;gap:10px;
+font-size:21px;font-weight:bold;color:var(--blue);
+}
+.logo{
+width:43px;height:43px;border-radius:12px;
+background:var(--blue);color:white;
+display:grid;place-items:center;font-size:25px;
+}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{
+text-decoration:none;color:var(--ink);
+font-size:14px;font-weight:bold;
+}
+nav a:hover{color:var(--red)}
+
+.hero{
+background:linear-gradient(120deg,#0756a5,#1679c9);
+color:white;padding:65px 0;
+}
+.hero-grid{
+display:grid;grid-template-columns:1.3fr .7fr;
+gap:25px;align-items:center;
+}
+.tag{
+background:#ffffff22;padding:7px 13px;
+border-radius:25px;font-size:13px;
+}
+.hero h1{
+font-size:clamp(30px,5vw,46px);
+line-height:1.3;margin:22px 0 12px;
+}
+.hero p{color:#e7f2ff;font-size:16px}
+.hero-art{
+background:#ffffff20;border:1px solid #ffffff55;
+border-radius:22px;padding:30px;
+text-align:center;font-size:75px;
+}
+.btn{
+display:inline-block;background:var(--red);
+color:white;text-decoration:none;
+padding:12px 22px;border-radius:9px;
+font-weight:bold;border:0;cursor:pointer;
+}
+.btn:hover{background:#c92e3b}
+
+section{padding:48px 0}
+.section-head{text-align:center;margin-bottom:27px}
+.section-head h2{margin:0 0 8px;font-size:27px}
+.section-head p{color:var(--muted);margin:0}
+
+.grid{
+display:grid;grid-template-columns:repeat(3,1fr);
+gap:17px;
+}
+.card{
+background:white;border:1px solid #e5edf5;
+border-radius:15px;padding:21px;
+box-shadow:0 5px 18px #18324b08;
+}
+.card .ico{font-size:32px}
+.card h3{margin:9px 0 5px;font-size:18px}
+.card p{color:var(--muted);font-size:14px}
+.card button{margin-top:10px}
+
+.search{
+display:flex;background:white;padding:5px;
+border-radius:10px;margin-top:22px;max-width:550px;
+}
+.search input{
+flex:1;min-width:0;border:0;outline:0;
+padding:12px;font-size:15px;
+}
+.search button{
+background:var(--red);color:white;border:0;
+padding:0 17px;border-radius:8px;cursor:pointer;
+}
+
+.course{
+background:white;border:1px solid #e5edf5;
+padding:18px;border-radius:13px;
+}
+.course h3{margin:5px 0}
+.course p{font-size:14px;color:var(--muted)}
+.course button{margin-top:8px}
+
+.info{
+background:#fff0f1;border:1px solid #ffd5d9;
+padding:25px;border-radius:16px;
+}
+footer{
+background:#102f50;color:#dceafa;
+padding:28px 0;text-align:center;font-size:14px;
+}
+
+.modal{
+display:none;position:fixed;inset:0;
+background:#0009;z-index:30;
+align-items:center;justify-content:center;padding:15px;
+}
+.modal-box{
+background:white;border-radius:15px;
+padding:25px;width:min(600px,100%);
+max-height:85vh;overflow:auto;
+}
+.modal-box h2{color:var(--blue)}
+.close{
+float:right;border:0;background:#eee;
+padding:7px 12px;border-radius:7px;cursor:pointer;
+}
+.lesson-content{white-space:pre-line}
+
+@media(max-width:800px){
+.hero-grid{grid-template-columns:1fr}
+.hero-art{display:none}
+.grid{grid-template-columns:repeat(2,1fr)}
+.nav{flex-direction:column;align-items:flex-start}
+nav{gap:12px}
+}
+@media(max-width:520px){
+.grid{grid-template-columns:1fr}
+.hero{padding:42px 0}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="wrap nav">
+<div class="brand">
+<div class="logo">⚖</div>
+Court Work Academy BD
+</div>
+<nav>
+<a href="#home">হোম</a>
+<a href="#courses">কোর্স</a>
+<a href="#classes">ক্লাস</a>
+<a href="#exam">পরীক্ষা</a>
+<a href="#contact">যোগাযোগ</a>
+</nav>
+</div>
+</header>
+
+<main id="home">
+
+<div class="hero">
+<div class="wrap hero-grid">
+<div>
+<span class="tag">সবার জন্য আইন ও আদালত বিষয়ক শিক্ষা</span>
+<h1>কোর্টের কাজ শিখুন<br>সহজ ভাষায়</h1>
+<p>
+আদালতের পরিচিতি, দেওয়ানি ও ফৌজদারি মামলা,
+দরখাস্ত লেখা এবং কম্পিউটারে কোর্টের কাজ
+ধাপে ধাপে শিখুন।
+</p>
+<a href="#courses" class="btn">প্রশিক্ষণ শুরু করুন</a>
+</div>
+<div class="hero-art">
+⚖️
+<div style="font-size:18px">
+শিখুন • বুঝুন • অনুশীলন করুন
+</div>
+</div>
+</div>
+</div>
+
+<section id="courses">
+<div class="wrap">
+<div class="section-head">
+<h2>আমাদের প্রশিক্ষণ বিভাগ</h2>
+<p>আপনার প্রয়োজন অনুযায়ী কোর্স বেছে নিন</p>
+</div>
+
+<div class="grid">
+
+<div class="card">
+<div class="ico">⚖️</div>
+<h3>আদালতের পরিচিতি</h3>
+<p>আদালতের ধরন, বিচারক ও আদালতের কার্যক্রম সম্পর্কে জানুন।</p>
+<button class="btn" onclick="openLesson(0)">শিখুন</button>
+</div>
+
+<div class="card">
+<div class="ico">📄</div>
+<h3>দেওয়ানি মামলা</h3>
+<p>আরজি, লিখিত জবাব ও দেওয়ানি মামলার প্রাথমিক ধারণা।</p>
+<button class="btn" onclick="openLesson(1)">শিখুন</button>
+</div>
+
+<div class="card">
+<div class="ico">👨‍⚖️</div>
+<h3>ফৌজদারি মামলা</h3>
+<p>ফৌজদারি আদালত ও মামলার প্রাথমিক কার্যক্রম।</p>
+<button class="btn" onclick="openLesson(2)">শিখুন</button>
+</div>
+
+<div class="card">
+<div class="ico">📝</div>
+<h3>দরখাস্ত লেখা</h3>
+<p>বিভিন্ন ধরনের আবেদন ও দরখাস্তের নমুনা।</p>
+<button class="btn" onclick="openLesson(3)">শিখুন</button>
+</div>
+
+<div class="card">
+<div class="ico">🏠</div>
+<h3>জমিজমা সংক্রান্ত মামলা</h3>
+<p>জমির স্বত্ব, বণ্টন ও দখল সংক্রান্ত মামলার ধারণা।</p>
+<button class="btn" onclick="openLesson(4)">শিখুন</button>
+</div>
+
+<div class="card">
+<div class="ico">💻</div>
+<h3>কম্পিউটারে কোর্টের কাজ</h3>
+<p>MS Word, A4 পৃষ্ঠা, PDF ও প্রিন্টের কাজ শিখুন।</p>
+<button class="btn" onclick="openLesson(5)">শিখুন</button>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="classes" style="background:#eef6ff">
+<div class="wrap">
+<div class="section-head">
+<h2>প্রশিক্ষণের ক্লাসসমূহ</h2>
+<p>ধাপে ধাপে ১২টি ক্লাস সম্পন্ন করুন</p>
+</div>
+
+<div class="search">
+<input id="searchBox" placeholder="ক্লাস খুঁজুন...">
+<button onclick="searchClasses()">খুঁজুন</button>
+</div>
+
+<div class="grid" id="classList" style="margin-top:22px"></div>
+<p id="noResult" style="display:none;text-align:center">
+কোনো ক্লাস পাওয়া যায়নি।
+</p>
+</div>
+</section>
+
+<section id="exam">
+<div class="wrap">
+<div class="info">
+<h2>📚 ব্যবহারিক পরীক্ষা</h2>
+<p>
+প্রতিটি ক্লাস শেষে প্রশ্নোত্তর, MCQ এবং
+ব্যবহারিক অনুশীলনের মাধ্যমে নিজের দক্ষতা যাচাই করুন।
+</p>
+<button class="btn" onclick="alert('পরীক্ষার বিভাগ পরবর্তী ধাপে তৈরি হবে।')">
+পরীক্ষা সম্পর্কে জানুন
+</button>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="wrap">
+<div class="section-head">
+<h2>আমাদের সম্পর্কে</h2>
+<p>
+Court Work Academy BD একটি শিক্ষামূলক প্রশিক্ষণ
+প্রকল্প। এখানে আদালত ও আইন-সংক্রান্ত প্রাথমিক
+জ্ঞান এবং কম্পিউটারভিত্তিক কাজ শেখানো হবে।
+</p>
+</div>
+<div class="card">
+<h3>⚠️ গুরুত্বপূর্ণ ঘোষণা</h3>
+<p>
+এই ওয়েবসাইটের প্রশিক্ষণ শিক্ষামূলক। এটি আইনজীবীর
+পরামর্শ, আইনগত প্রতিনিধিত্ব বা পেশাগত সনদের বিকল্প নয়।
+আদালতে দাখিলের আগে প্রয়োজনীয় কাগজপত্র আইনজীবীর
+মাধ্যমে যাচাই করাতে হবে।
+</p>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer>
+<div class="wrap">
+© ২০২৬ Court Work Academy BD
+<br>সবার জন্য সহজ আইন ও আদালত বিষয়ক শিক্ষা
+</div>
+</footer>
+
+<div class="modal" id="lessonModal">
+<div class="modal-box">
+<button class="close" onclick="closeLesson()">বন্ধ করুন ✕</button>
+<div id="lessonBody"></div>
+</div>
+</div>
+
+<script>
+
+const lessons = [
+{
+title:"ক্লাস ০১: আদালতের পরিচিতি",
+desc:"বাংলাদেশের আদালত ব্যবস্থার প্রাথমিক ধারণা।",
+content:`বাংলাদেশের বিচার বিভাগ সম্পর্কে প্রাথমিক ধারণা:
+
+১. সুপ্রিম কোর্ট
+২. হাইকোর্ট বিভাগ
+৩. অধস্তন আদালত
+৪. দেওয়ানি আদালত
+৫. ফৌজদারি আদালত
+
+শিক্ষণীয় বিষয়:
+আদালতের বিভিন্ন স্তর, বিচারিক দায়িত্ব এবং
+আদালতের কার্যক্রম সম্পর্কে ধারণা অর্জন করা।`
+},
+{
+title:"ক্লাস ০২: দেওয়ানি মামলা",
+desc:"দেওয়ানি মামলার প্রাথমিক পরিচিতি।",
+content:`দেওয়ানি মামলা সাধারণত ব্যক্তিগত অধিকার,
+সম্পত্তি, চুক্তি ও অন্যান্য দেওয়ানি বিরোধ
+নিষ্পত্তির জন্য করা হয়।
+
+প্রাথমিক বিষয়:
+১. আরজি কী?
+২. লিখিত জবাব কী?
+৩. বাদী ও বিবাদী কারা?
+৪. আদালতের এখতিয়ার কী?
+
+প্রযোজ্য আইন ও নিয়ম আইনজীবীর সহায়তায় শিখতে হবে।`
+},
+{
+title:"ক্লাস ০৩: ফৌজদারি মামলা",
+desc:"ফৌজদারি বিচারব্যবস্থার প্রাথমিক পরিচিতি।",
+content:`ফৌজদারি মামলা অপরাধের অভিযোগ ও বিচার
+সংক্রান্ত কার্যক্রমের সঙ্গে সম্পর্কিত।
+
+প্রাথমিক বিষয়:
+১. অভিযোগ
+২. এজাহার বা FIR
+৩. তদন্ত
+৪. জামিন
+৫. বিচার কার্যক্রম
+
+প্রতিটি বিষয়ের আইনগত প্রয়োগ আলাদাভাবে শিখতে হবে।`
+},
+{
+title:"ক্লাস ০৪: দরখাস্ত লেখা",
+desc:"আদালতের বিভিন্ন আবেদনপত্রের পরিচিতি।",
+content:`দরখাস্ত হলো আদালতের কাছে কোনো বিষয়
+উপস্থাপন বা প্রতিকার চেয়ে লিখিত আবেদন।
+
+শেখার বিষয়:
+১. দরখাস্তের শিরোনাম
+২. আদালতের নাম
+৩. মামলার নম্বর
+৪. পক্ষগণের পরিচয়
+৫. আবেদনের বিষয়
+৬. প্রার্থনা
+৭. তারিখ ও স্বাক্ষরের স্থান
+
+নমুনা তৈরি ও আইনজীবীর যাচাই প্রয়োজন।`
+},
+{
+title:"ক্লাস ০৫: জমিজমা সংক্রান্ত মামলা",
+desc:"জমির মালিকানা ও বণ্টন বিষয়ে প্রাথমিক ধারণা।",
+content:`জমি সংক্রান্ত বিরোধের সাধারণ বিষয়:
+
+১. মালিকানা বা স্বত্ব
+২. জমির দখল
+৩. বণ্টন
+৪. দলিল
+৫. খতিয়ান ও নামজারি
+৬. জমির তফসিল
+
+জমির কাগজপত্র যাচাই ছাড়া কোনো আইনি সিদ্ধান্ত
+নেওয়া উচিত নয়।`
+},
+{
+title:"ক্লাস ০৬: কম্পিউটারে কোর্টের কাজ",
+desc:"MS Word ও প্রিন্টিংয়ের ব্যবহারিক প্রশিক্ষণ।",
+content:`কম্পিউটারে কোর্টের কাগজ তৈরি:
+
+১. MS Word চালু করা
+২. A4 পৃষ্ঠা নির্বাচন
+৩. মার্জিন ঠিক করা
+৪. বাংলা ফন্ট নির্বাচন
+৫. শিরোনাম ও অনুচ্ছেদ সাজানো
+৬. PDF তৈরি
+৭. প্রিন্ট করা
+
+পরবর্তী ক্লাসে হাতে-কলমে অনুশীলন করা হবে।`
+}
+];
+
+const classList=document.getElementById("classList");
+
+function renderClasses(items){
+classList.innerHTML="";
+items.forEach((lesson)=>{
+const index=lessons.indexOf(lesson);
+classList.innerHTML+=`
+<div class="course">
+<h3>${lesson.title}</h3>
+<p>${lesson.desc}</p>
+<button class="btn" onclick="openLesson(${index})">
+ক্লাস করুন
+</button>
+</div>`;
+});
+}
+
+function searchClasses(){
+const q=document.getElementById("searchBox").value.trim().toLowerCase();
+const result=lessons.filter(l=>
+(l.title+" "+l.desc).toLowerCase().includes(q)
+);
+renderClasses(result);
+document.getElementById("noResult").style.display=
+result.length?"none":"block";
+}
+
+document.getElementById("searchBox").addEventListener("input",searchClasses);
+
+function openLesson(index){
+const lesson=lessons[index];
+document.getElementById("lessonBody").innerHTML=`
+<h2>${lesson.title}</h2>
+<p>${lesson.desc}</p>
+<hr>
+<div class="lesson-content">${lesson.content}</div>
+<p style="color:#64748b;font-size:13px">
+এই পাঠটি প্রাথমিক শিক্ষার জন্য। প্রয়োজনীয় আইন ও
+প্রক্রিয়া হালনাগাদ উৎস থেকে যাচাই করুন।
+</p>`;
+document.getElementById("lessonModal").style.display="flex";
+}
+
+function closeLesson(){
+document.getElementById("lessonModal").style.display="none";
+}
+
+renderClasses(lessons);
+
+</script>
+</body>
+</html>
+
